@@ -73,7 +73,7 @@ Then launch Codex and run `/plugins` to browse and install the **trendyol-integr
 For best results, add a `CLAUDE.md` to your integration project root. This gives Claude Code Trendyol-specific rules (MCP-first, stage-before-production, async awareness) in the context of your own project — not just inside this plugin.
 
 ```bash
-curl -o CLAUDE.md https://raw.githubusercontent.com/trendyol/trendyol-integration-developer-tool/main/CLAUDE.md
+curl -o CLAUDE.md https://raw.githubusercontent.com/trendyol/trendyol-integration-developer-tool/master/CLAUDE.md
 ```
 
 Or copy it manually from this repository. The file is safe to commit alongside your project.
@@ -207,7 +207,8 @@ Claude analyzes the project structure, identifies the HTTP client in use, calls 
 ```
 trendyol-integration-developer-tool/
 ├── .claude-plugin/
-│   └── plugin.json          — plugin manifest
+│   ├── plugin.json          — plugin manifest
+│   └── marketplace.json     — marketplace manifest
 ├── hooks/
 │   ├── hooks.json           — PreToolUse hook registration
 │   └── pretool-guard.mjs    — production API safety guard
@@ -215,7 +216,6 @@ trendyol-integration-developer-tool/
 │   └── trendyol-integration-developer-tool/
 │       └── SKILL.md         — specialist behavior rules and workflow
 ├── .mcp.json                — MCP server connection (managed endpoint)
-├── marketplace.json         — marketplace manifest
 └── LEGAL.md                 — terms, data handling, liability
 ```
 
